@@ -1,0 +1,22 @@
+>202 {"setup":{"model":"projects/REDACTED/locations/REDACTED/publishers/google/models/gemini-2.0-flash-live-preview-04-09","generationConfig":{"responseModalities":["AUDIO"]},"outputAudioTranscription":{}}}
+<86 {
+  "setupComplete": {
+    "sessionId": "66755954-0ad4-4e0b-b021-d457073bde47"
+  }
+}
+
+>120 {"clientContent":{"turns":[{"role":"user","parts":[{"text":"Hello what should we talk about?"}]}],"turnComplete":true}}
+<60 {
+  "serverContent": {
+    "outputTranscription": {}
+  }
+}
+
+<84 {
+  "serverContent": {
+    "outputTranscription": {
+      "text": "We"
+    }
+  }
+}
+

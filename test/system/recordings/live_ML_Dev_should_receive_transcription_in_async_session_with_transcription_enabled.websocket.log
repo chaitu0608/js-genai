@@ -1,0 +1,30 @@
+>89 {"setup":{"model":"models/gemini-live-2.5-flash-preview","outputAudioTranscription":{}}}
+<27 {
+  "setupComplete": {}
+}
+
+>120 {"clientContent":{"turns":[{"parts":[{"text":"Hello what should we talk about?"}],"role":"user"}],"turnComplete":true}}
+<84 {
+  "serverContent": {
+    "outputTranscription": {
+      "text": "We"
+    }
+  }
+}
+
+<162 {
+  "serverContent": {
+    "outputTranscription": {
+      "text": " could talk about anything you like. Perhaps you have a hobby or an interest you"
+    }
+  }
+}
+
+<160 {
+  "serverContent": {
+    "outputTranscription": {
+      "text": "'d like to discuss, or maybe there's a topic you've been curious about lately."
+    }
+  }
+}
+
