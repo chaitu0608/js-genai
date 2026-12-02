@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [googleapis/js-genai](https://github.com/googleapis/js-genai) · License: Apache-2.0
+
 > 📘 **Full project documentation:** see [DOCUMENTATION.md](DOCUMENTATION.md).
 
 # Google Gen AI SDK for TypeScript and JavaScript
